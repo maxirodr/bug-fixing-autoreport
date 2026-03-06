@@ -1,0 +1,16 @@
+{
+  "name": "bug-fixing-autoreport",
+  "description": "Adds structured error logging, a secure /api/errors endpoint, and a /bug-report command to any Laravel or Node/Express project. Enables Claude to fetch production errors, analyze root causes, and propose fixes.",
+  "author": {
+    "name": "maxirodr"
+  },
+  "keywords": [
+    "error-logging",
+    "bug-report",
+    "debugging",
+    "production-errors",
+    "laravel",
+    "express",
+    "error-tracking"
+  ]
+}
